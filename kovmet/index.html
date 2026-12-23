@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru-BY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ковмет — лестницы на металлокаркасе и навесы в Минске</title>
+<meta name="description" content="Металлические лестницы, навесы, ограждения и антресоли в Минске и области. Посмотрите варианты в 3D и закажите расчёт по вашим размерам или фото.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1a1917">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/double.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script src="settings.js" defer></script><script src="stair-view.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+<symbol id="next" viewBox="0 0 24 24"><path d="M2.75 12h18m-7.5-7.5 7.5 7.5-7.5 7.5"/></symbol>
+<symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="M12 1.7 21.4 7v10L12 22.3 2.6 17V7L12 1.7ZM2.6 7l9.4 5.3L21.4 7M12 12.3v10"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M6 3h1.7l2.2 5.5-2.2 2a14.1 14.1 0 0 0 5.8 5.8l2-2.2L21 16.3V18a3 3 0 0 1-3.5 3A17.8 17.8 0 0 1 3 6.5 3 3 0 0 1 6 3Z"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M3.5 12h17M12 3.5v17"/></symbol>
+<symbol id="clip" viewBox="0 0 24 24"><path d="m20.7 10.3-9.1 9.1A5.7 5.7 0 0 1 3.5 11.3L12.8 2a4 4 0 0 1 5.7 5.7L9.6 16.6a2 2 0 0 1-2.8-2.8L15 5.6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M4 10a8.4 8.4 0 1 1 .7 6M4 4v6h6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 0 1 16 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+</svg>
+<a class="skip" href="#catalog">К каталогу</a>
+<main>
+<section class="hero" id="home" aria-label="Лестницы и навесы">
+<div class="scene" aria-hidden="true"><img class="active" alt="" src="assets/double.webp" fetchpriority="high"></div>
+<header><div class="wrap bar">
+<a class="brand" href="#home" aria-label="Ковмет, главная"><img src="assets/mark.svg" alt="">КОВМЕТ</a>
+<nav aria-label="Основная навигация" id="navigation">
+<div class="dropdown"><button id="menuCatalog" aria-expanded="false" aria-controls="subnav">Каталог <svg class="ico"><use href="#chev"/></svg></button>
+<div id="subnav" hidden><a href="#catalog">Весь каталог</a><a href="#double">Лестницы в дом</a><a href="#mono">Монокосоур</a><a href="#canopy">Навесы</a><a href="#outdoor">Уличные лестницы</a><a href="#rail">Ограждения</a><a href="#deck">Антресоли</a><a href="#other-products">Крыльцо и другие изделия</a></div></div>
+<a href="#prices">Цены</a><a href="#constructor">3D-конструктор</a><a href="#process">Как работаем</a><a href="#contacts">Контакты</a>
+</nav>
+<div class="head-contact"><a class="tel" href="tel:+375296017646"><svg class="ico"><use href="#phone"/></svg><span>+375 (29) 601-76-46</span></a><button class="btn small outline" data-call>Заказать звонок</button></div>
+<button class="burger" aria-label="Меню" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+</div></header>
+<div class="wrap hero-content">
+<div class="hero-text">
+<div class="eyebrow">Минск и Минская область</div>
+<h1>Лестницы на<br>металлокаркасе</h1>
+<p id="intro">Изготовим и установим лестницу по вашим размерам. Подберём ступени, ограждение и цвет каркаса.</p>
+<div class="actions"><button class="btn primary" id="heroQuote">Рассчитать стоимость <svg class="ico"><use href="#ne"/></svg></button>
+<a class="btn outline" href="#constructor" id="heroView"><svg class="ico"><use href="#cube"/></svg>Смотреть в 3D</a></div>
+</div>
+</div>
+<div id="hotspots"></div>
+<div class="wrap hero-bottom">
+<div class="slider-control"><button class="circle" aria-label="Предыдущая визуализация" id="prev"><svg class="ico back"><use href="#next"/></svg></button><button class="circle" aria-label="Следующая визуализация" id="forward"><svg class="ico"><use href="#next"/></svg></button>
+<div class="counter"><span id="slideNumber">01</span><div class="track"></div><span>04</span></div></div>
+<button id="slideName" aria-live="polite"><span><small>Визуализация</small><strong>На двух косоурах</strong></span><svg class="ico"><use href="#ne"/></svg></button>
+</div>
+</section>
+<section class="promo" id="promo"><div class="wrap promo-inner"><div class="badge">Акция</div><div class="promo-text"><h2>Каркас на двух косоурах за <span data-promo></span></h2>
+<p>Один пролёт без чистовой отделки. Замер, доставка и монтаж в Минске и Минском районе включены.</p></div>
+<button class="text-link" data-quote="promo">Заказать по акции <svg class="ico"><use href="#ne"/></svg></button></div></section>
+
+<section id="catalog" class="wrap section">
+<div class="section-head"><div><div class="eyebrow">Каталог</div><h2>Что мы изготавливаем</h2></div>
+<div class="filters" role="group" aria-label="Фильтр каталога"><button aria-pressed="true" data-filter="all">Все</button><button aria-pressed="false" data-filter="stairs">Лестницы</button><button aria-pressed="false" data-filter="canopy">Навесы</button><button aria-pressed="false" data-filter="other">Другие изделия</button></div></div>
+<div id="items" class="items"></div>
+<div id="other-products"></div>
+<p class="note">В каталоге представлены визуализации. Размеры, материал и отделку согласуем под ваш объект.</p>
+</section>
+
+<section id="constructor" class="section pale"><div class="wrap">
+<div class="eyebrow">3D-конструктор</div><h2>Посмотрите со всех сторон</h2>
+<div class="studio"><div class="view">
+<canvas id="model" aria-label="Интерактивная модель. Вращайте кнопками или перетаскивайте." tabindex="0"></canvas>
+<button id="resetView" aria-label="Вернуть исходный ракурс" class="circle"><svg class="ico"><use href="#reset"/></svg></button>
+<div class="view-info"><button class="circle" id="turnLeft" aria-label="Повернуть влево"><svg class="ico back"><use href="#next"/></svg></button><span>Вращайте модель</span><button class="circle" id="turnRight" aria-label="Повернуть вправо"><svg class="ico"><use href="#next"/></svg></button></div>
+</div>
+<div class="settings"><label for="kind">Конструкция</label><select id="kind"></select>
+<div id="sizes"></div>
+<div id="frameColors"></div><div id="woodColors"></div>
+<label class="check" id="railOption"><input type="checkbox" id="rails" checked>Добавить перила к лестнице</label>
+<button class="btn primary" id="sendModel">Запросить расчёт <svg class="ico"><use href="#ne"/></svg></button>
+</div></div><p class="note">Модель помогает выбрать внешний вид. Рабочий чертёж и размеры креплений уточняем после замера.</p>
+</div></section>
+<section class="wrap section prices" id="prices">
+<div><div class="eyebrow">Цены в BYN</div><h2>Сколько стоит изготовление</h2><p>На сумму влияют размеры, число поворотов, отделка и сложность монтажа. Для предварительной оценки подойдёт фото с примерными размерами.</p><button class="btn dark" data-photo><svg class="ico"><use href="#clip"/></svg>Рассчитать по фото</button></div>
+<div id="priceList"></div>
+</section>
+<section id="canopies" class="feature"><img loading="lazy" alt="Визуализация навеса для автомобиля на стальных стойках" src="assets/canopy.webp"><div class="wrap"><div class="eyebrow">Для дома и участка</div><h2>Навесы из металла</h2><p>Для машины, террасы или входа в дом. Подберём расположение стоек с учётом въезда, открывания дверей и прохода к дому.</p>
+<div class="actions"><button class="btn primary" data-quote="canopy">Рассчитать навес <svg class="ico"><use href="#ne"/></svg></button><a class="btn outline" href="#constructor" data-view="canopy"><svg class="ico"><use href="#cube"/></svg>Смотреть в 3D</a></div></div></section>
+<section id="portfolio" class="wrap section" hidden><div class="eyebrow">Портфолио</div><h2>Выполненные заказы</h2><div class="items" id="built"></div></section>
+<section id="process" class="wrap section process"><div><div class="eyebrow">Как работаем</div><h2>От замера до монтажа</h2>
+<ol><li><h3>Обсуждаем задачу</h3><p>Покажите место установки на фото или пришлите план. Уточним, что нужно изготовить, и назовём ориентир по цене.</p></li>
+<li><h3>Проверяем размеры</h3><p>На объекте учитываем перепады высот, отделку и точки крепления. Согласуем чертёж, смету, оплату и сроки в договоре.</p></li>
+<li><h3>Изготавливаем каркас</h3><p>Режем и свариваем детали, проверяем размеры. Подготавливаем металл под выбранное покрытие.</p></li>
+<li><h3>Устанавливаем на объекте</h3><p>Доставляем конструкцию, собираем её и проверяем крепления. Вместе с вами осматриваем готовое изделие.</p></li></ol></div>
+<img loading="lazy" src="assets/workshop.webp" alt="Иллюстрация сварки стального косоура в мастерской"></section>
+<section class="pale" id="guide"><div class="wrap section"><div class="eyebrow">До замера</div><h2>Памятки для заказчика</h2><div id="articles"></div></div></section>
+<section class="wrap section" id="reviews" hidden><div class="eyebrow">Ковмет</div><h2>Отзывы заказчиков</h2><div id="comments"></div></section>
+<section class="wrap section questions" id="faq">
+<div><div class="eyebrow">Вопросы и ответы</div><h2>Что стоит уточнить</h2></div>
+<div class="faq">
+<details><summary>Можно заказать только металлокаркас?</summary><p>Да. Если ступени будет делать столяр, заранее передайте их толщину и схему крепления. Это поможет согласовать высоту первой и последней ступени с уровнем чистого пола.</p></details>
+<details><summary>Зачем измерять высоту от пола до пола?</summary><p>Так учитывают всю высоту подъёма, включая перекрытие. Если ремонт ещё продолжается, укажите толщину будущей стяжки и напольного покрытия на каждом этаже.</p></details>
+<details><summary>Подойдёт ли лестница с поворотом?</summary><p>Пришлите план проёма и фото снизу. Посмотрим, где удобно сделать поворот, поместится ли площадка и останется ли достаточно места над лестницей.</p></details>
+<details><summary>Что нужно для расчёта навеса?</summary><p>Укажите длину и ширину площадки, желаемую высоту проезда, материал кровли и населённый пункт. На фото захватите ворота, стены и водостоки рядом с площадкой.</p></details>
+<details><summary>Как оплачивается заказ и сколько стоит доставка?</summary><p>Состав работ, сумму аванса и порядок расчётов согласуем до начала производства. Стоимость доставки зависит от адреса и габаритов изделия. Для акционного каркаса в Минске и Минском районе доставка уже включена.</p></details>
+<details><summary>Когда можно узнать срок изготовления?</summary><p>После уточнения размеров, отделки и комплектации сверим график производства и согласуем дату. Если нужно закончить к определённому этапу ремонта, укажите это в заявке.</p></details></div>
+</section>
+</main>
+<footer id="contacts"><div class="wrap">
+<div class="footer-main"><div><div class="eyebrow">Контакты</div><h2>Обсудим ваш проект?</h2><p>Пришлите фото места установки или позвоните мастеру.</p><button class="btn primary" data-photo>Приложить фото <svg class="ico"><use href="#clip"/></svg></button></div>
+<div class="footer-phone"><a href="tel:+375296017646">+375 (29) 601-76-46</a><button data-call class="text-link">Заказать звонок <svg class="ico"><use href="#ne"/></svg></button><span><svg class="ico"><use href="#pin"/></svg>Минск и Минская область</span></div></div>
+<div class="foot-links"><a class="brand" href="#home"><img src="assets/mark.svg" alt="">КОВМЕТ</a><a href="#catalog">Каталог</a><a href="#canopies">Навесы</a><a href="#portfolio" hidden>Наши работы</a><a href="#guide">Памятки</a><a href="#faq">Вопросы</a><a href="#reviews" hidden>Отзывы</a><button data-feedback>Оставить отзыв</button><a class="up circle" href="#home" aria-label="Наверх"><svg class="ico"><use href="#next"/></svg></a></div>
+<div class="foot-note"><span>© Ковмет</span><button data-policy>Обработка персональных данных</button></div>
+</div></footer>
+<dialog id="panel" aria-labelledby="panelTitle"><button class="close circle" aria-label="Закрыть" data-close><svg class="ico"><use href="#close"/></svg></button><div id="panelBody"></div></dialog>
+<dialog id="privacy" aria-labelledby="policyTitle"><button class="close circle" aria-label="Закрыть условия" data-close><svg class="ico"><use href="#close"/></svg></button><div class="inset"><h2 id="policyTitle">Обработка данных</h2><p>Заявка формируется в вашем браузере. Сайт не отправляет на сервер данные из формы и фотографии.</p><p>Чтобы передать заявку мастеру, отправьте подготовленный текст или файл через выбранное приложение на номер <a href="tel:+375296017646">+375 (29) 601-76-46</a>. Проверьте получателя перед отправкой.</p><button class="btn dark" data-close>Закрыть</button></div></dialog>
+</body>
+</html>
